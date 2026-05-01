@@ -1,0 +1,247 @@
+{
+  "main": {
+    "id": "457ebf2f9e0cc403",
+    "type": "split",
+    "children": [
+      {
+        "id": "cd14ba0e124da33a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cab8d0c79410cb1d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2. semestr/Řízení lidských zdrojů/2.4 Personální marketing, employerbranding a nábor pracovníků/2.4.2 Co tvoří značku zaměstnavatele.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2.4.2 Co tvoří značku zaměstnavatele"
+            }
+          },
+          {
+            "id": "623aea781dad8ce5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.7 Rozvoj lidí.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2.3.7 Rozvoj lidí"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2cd70bab101e668c",
+    "type": "split",
+    "children": [
+      {
+        "id": "8f9bebc22a232a1d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "71592d6f2043744c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Průzkumník souborů"
+            }
+          },
+          {
+            "id": "9b2a64e43d5d88c7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Hledat"
+            }
+          },
+          {
+            "id": "5da208ec8ab9fd58",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Záložky"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "38a44dc7c94b527a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f55d7020c9733ac3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84d11abc21439746",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Zpětné odkazy"
+            }
+          },
+          {
+            "id": "fad7cb28baf35057",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Odchozí odkazy"
+            }
+          },
+          {
+            "id": "56720dd989a7e199",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Štítky"
+            }
+          },
+          {
+            "id": "e0ce19d3efb42b76",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Všechny vlastnosti"
+            }
+          },
+          {
+            "id": "17d43802050f4ffc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Přehled"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Otevřít rychlé přepínání": false,
+      "graph:Otevřít graf": false,
+      "canvas:Vytvořit nový canvas": false,
+      "daily-notes:Otevřít dnešní poznámku": false,
+      "templates:Vložit šablonu": false,
+      "command-palette:Otevřít paletu příkazů": false,
+      "bases:Vytvořit novou základnu": false
+    }
+  },
+  "active": "623aea781dad8ce5",
+  "lastOpenFiles": [
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.6 Týmová spolupráce a vedení týmu.md",
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.5 Wellbeing pracovníků.md",
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.3 Motivace a angažovanost.md",
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.7 Rozvoj lidí.md",
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.4 Motivace v praxi.md",
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.2 Situační styly vedení a adekvátnost jejich užívání.md",
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.1 Schopnosti manažera versus schopnosti leadera.md",
+    "2. semestr/Řízení lidských zdrojů/2.2 Personální strategie a plánování/2.2.5 Systém personálního plánování.md",
+    "2. semestr/Řízení lidských zdrojů/2.2 Personální strategie a plánování/2.2.4 Plánování lidských zdrojů.md",
+    "2. semestr/Řízení lidských zdrojů/2.2 Personální strategie a plánování/2.2.3 Analýza pracovního místa.md",
+    "2. semestr/Řízení lidských zdrojů/2.2 Personální strategie a plánování/2.2.2 Strategie a politiky lidských zdrojů.md",
+    "2. semestr/Řízení lidských zdrojů/2.2 Personální strategie a plánování/2.2.1 Vize, poslání, cíle.md",
+    "2. semestr/Řízení lidských zdrojů/2.1 Personální řízení a jeho úloha v podniku/2.1.5 Etický rozměr.md",
+    "2. semestr/Řízení lidských zdrojů/2.1 Personální řízení a jeho úloha v podniku/2.1.4 Řízení lidských zdrojů a výkon organizace.md",
+    "2. semestr/Řízení lidských zdrojů/2.1 Personální řízení a jeho úloha v podniku/2.1.3 Zabezpečení řízení lidských zdrojů - systém a role.md",
+    "2. semestr/Řízení lidských zdrojů/2.1 Personální řízení a jeho úloha v podniku/2.1.2 Strategické řízení lidských zdrojů.md",
+    "2. semestr/Řízení lidských zdrojů/2.1 Personální řízení a jeho úloha v podniku/2.1.1 Definice a teorie řízení lidských zdrojů (ŘLZ).md",
+    "2. semestr/Řízení lidských zdrojů/TAHAK_TEST.md",
+    "2. semestr/Řízení lidských zdrojů/2.12 Personální informační systémy a personální dokumentace/2.12.3 Struktura HRIS, LMS a Bezpečnost.md",
+    "2. semestr/Řízení lidských zdrojů/2.12 Personální informační systémy a personální dokumentace/2.12.2 Obsah a funkce HRIS (Informační systém pro řízení lidských zdrojů).md",
+    "2. semestr/Řízení lidských zdrojů/2.12 Personální informační systémy a personální dokumentace/2.12.1 Personální informační systém (HRIS).md",
+    "2. semestr/Řízení lidských zdrojů/2.11 Mezinárodní managment lidských zdrojů a jeho specifika/2.11.5 Interkulturní komunikace a příprava manažerů.md",
+    "2. semestr/Řízení lidských zdrojů/2.12 Personální informační systémy a personální dokumentace",
+    "2. semestr/Řízení lidských zdrojů/2.11 Mezinárodní managment lidských zdrojů a jeho specifika/2.11.4 Mezinárodní řízení pracovního výkonu.md",
+    "2. semestr/Řízení lidských zdrojů/2.11 Mezinárodní managment lidských zdrojů a jeho specifika/2.11.3 Mezinárodní řízení talentů.md",
+    "2. semestr/Řízení lidských zdrojů/2.11 Mezinárodní managment lidských zdrojů a jeho specifika/2.11.2 Mezinárdoní řízení odmněňování.md",
+    "2. semestr/Řízení lidských zdrojů/2.11 Mezinárodní managment lidských zdrojů a jeho specifika/2.11.1 Mezinárodní plánování a zabezpečení lidských zdrojů.md",
+    "2. semestr/Řízení lidských zdrojů/2.11 Mezinárodní managment lidských zdrojů a jeho specifika",
+    "2. semestr/Řízení lidských zdrojů/2.10 Podniková kůltura",
+    "2. semestr/Řízení lidských zdrojů/2.9 Odměňování pracovníků, zaměstnanecké výhody",
+    "2. semestr/Řízení lidských zdrojů/2.8 Vzdělávání a rozvoj pracovníků, řízení kariéry",
+    "2. semestr/Řízení lidských zdrojů/2.7 Řízení výkonu a hodnocení pracovníků",
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů/2.3.2 Situační styly vedení a adekvátnost jejich užívání",
+    "2. semestr/Řízení lidských zdrojů/2.6 Pracovní adaptace zaměstnance",
+    "2. semestr/Řízení lidských zdrojů/2.5 Získávání a výběr zaměstnance",
+    "2. semestr/Řízení lidských zdrojů/2.3 Role liniového manažera v řízení lidských zdrojů",
+    "2. semestr/Základy řízení podniku/Managment/2. Plánování/Obrázky/Rozdeleni planu podle ruznych kriterii.png",
+    "2. semestr/Základy řízení podniku/Managment/2. Plánování/Obrázky/Planovani.png",
+    "2. semestr/Základy řízení podniku/Managment/1. Úvod do managmentu/Obrázky/STEELPED.png",
+    "1. semestr/Základy softwarového vývoje/Softwarový vývoj/9. Agilní metodiky vývoje/Obrázky/9.4 Scrum.png",
+    "1. semestr/Základy softwarového vývoje/Softwarový vývoj/9. Agilní metodiky vývoje/Obrázky/9.4 Role.png",
+    "1. semestr/Základy softwarového vývoje/Softwarový vývoj/9. Agilní metodiky vývoje/Obrázky/9.1 Rozdil.png",
+    "1. semestr/Základy softwarového vývoje/Softwarový vývoj/8. Disciplíny metodiky RUP/Obrázky/8.5 Zmenove rizeni.png",
+    "1. semestr/Základy softwarového vývoje/Softwarový vývoj/8. Disciplíny metodiky RUP/Obrázky/8.5 CM.png",
+    "1. semestr/Základy softwarového vývoje/Softwarový vývoj/8. Disciplíny metodiky RUP/Obrázky/8.4 Verifikace a validace.png",
+    "1. semestr/Základy softwarového vývoje/Softwarový vývoj/8. Disciplíny metodiky RUP/Obrázky/8.3 Modely.png"
+  ]
+}
